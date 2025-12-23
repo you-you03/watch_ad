@@ -1,0 +1,12 @@
+ocr:
+  lang: "jpn+eng"
+query_detection:
+  max_top_ratio: 0.25
+  line_y_tolerance: 12
+  min_query_length: 4
+review_gate:
+  confidence_threshold: 0.80
+  query_confidence_threshold: 0.70
+  mapping_confidence_threshold: 0.70
+  min_headline_length: 6
+  suspicious_char_ratio: 0.20
